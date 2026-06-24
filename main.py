@@ -35,6 +35,13 @@ def decode_cursor(cursor):
         base64.urlsafe_b64decode(cursor.encode()).decode()
     )
 
+@app.get("/health")
+def health():
+    return {
+        "status": "ok",
+        "cors_enabled": True
+    }
+
 @app.get("/products")
 def get_products(
     limit: int = Query(20, le=100),
