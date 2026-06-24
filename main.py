@@ -17,7 +17,8 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://pagination-one-delta.vercel.app"],
+    allow_origins=["https://pagination-one-delta.vercel.app",
+                  "https://pagination-ktjj23haj-shreesquad.vercel.app"],
 
     allow_credentials=True,
     allow_methods=["*"],
