@@ -4,7 +4,7 @@ from sqlalchemy import create_engine
 df = pd.read_csv("products_dataset.csv")
 
 engine = create_engine(
-    "mysql+pymysql://root:root@localhost/products"
+    "mysql+pymysql://root:OfSytjVVigoecXVBpQLedXtBQDKfLxIE@reseau.proxy.rlwy.net:47989/railway"
 )
 
 df.to_sql(

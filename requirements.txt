@@ -1,2 +1,6 @@
-uvicorn
 fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+pydantic
